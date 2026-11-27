@@ -70,15 +70,15 @@
 
 # | Carlos Dariel Cruz Peñate | Base, integración, menú |
 
-# | (nombre) | Productos |
+# | Andriel Cabrera Marino | Productos |
 
-# | (nombre) | Inventario |
+# | Angel Suárez Maqueira | Inventario |
 
-# | (nombre) | Compras y finanzas |
+# | Dariel García Montano | Compras y finanzas |
 
-# | (nombre) | Ventas |
+# | Maikel Ernesto Serrano Moreno | Ventas |
 
-# | (nombre) | Reportes y documentación |
+# | Oriel Rodríguez Laza | Reportes y documentación |
 
 # 
 
