@@ -1,7 +1,7 @@
 #include "reportes.h"
 #include <iostream>
 
-// Cuerpos temporales: el modulo de reportes se implementa despues
+
 void mostrar_resumen_general(void) { cout << "(reporte pendiente)" << "\n"; }
 void mostrar_promedio_precios(void) { cout << "(reporte pendiente)" << "\n"; }
 void mostrar_promedio_ventas(void) { cout << "(reporte pendiente)" << "\n"; }
