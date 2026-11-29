@@ -87,11 +87,11 @@ string validar_texto_no_vacio(string mensaje)
     }
 }
 
-bool confirmacion(string mensaje + " (si/no): ")
+bool confirmacion(string mensaje)
 {
     while(true)
     {
-        string respuesta = leer_linea(mensaje);
+        string respuesta = leer_linea(mensaje  + " (si/no): ");
         for(size_t i = 0; i < respuesta.size(); i++)
         {
             respuesta[i] = tolower((unsigned char)respuesta[i]);
