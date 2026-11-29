@@ -13,7 +13,7 @@ double validar_decimal_positivo(string mensaje);
 // pide un texto no vacio hasta q cumpla las condiciones y lo retorna
 string validar_texto_no_vacio(string mensaje);
 
-//aceptar solo respuestas validas(si y no con sus case), devuelve true para si y false para no
+//aceptar solo respuestas validas(si y no con sus case), devuelve true para si y false para no (respuestas validas:  no, n, si, y o yes)
 bool confirmacion(string mensaje);
 
 #endif
